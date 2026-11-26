@@ -1,6 +1,6 @@
 # Goutam Kathuria
 
-### Next.js & React Full-Stack Developer
+### Full-Stack Developer (MERN)
 
 I build modern, production-focused web applications with React, Next.js, Node.js, Express, and MongoDB.
 
